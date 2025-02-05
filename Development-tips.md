@@ -7,3 +7,9 @@ adb logcat --pid=`adb shell pidof -s net.tai2.voicepost`
 # Build production build files
 
 See https://docs.expo.dev/guides/local-app-production/
+
+# Launch emulator
+
+```
+emulator -avd Medium_Phone_API_35
+```
