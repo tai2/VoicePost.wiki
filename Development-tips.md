@@ -13,3 +13,9 @@ See https://docs.expo.dev/guides/local-app-production/
 ```
 emulator -avd Medium_Phone_API_35
 ```
+
+# List emulators
+
+```
+emulator -list-avds
+```
