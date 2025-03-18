@@ -19,3 +19,10 @@ emulator -avd Medium_Phone_API_35
 ```
 emulator -list-avds
 ```
+
+# Launch app through deep links
+
+```
+npx uri-scheme open net.tai2.voicepost:///settings --ios
+npx uri-scheme open net.tai2.voicepost:///settings --android
+```
