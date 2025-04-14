@@ -20,6 +20,12 @@ emulator -avd Medium_Phone_API_35
 emulator -list-avds
 ```
 
+# List Simulators
+
+```
+xcrun simctl list devices
+```
+
 # Launch app through deep links
 
 ```
