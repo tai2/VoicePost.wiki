@@ -28,5 +28,5 @@ On the Expo dashboard:
 Run:
 
 ```
-eas build --platform ios
+eas build --platform ios # refreshes the "App Store" credentials
 ```
