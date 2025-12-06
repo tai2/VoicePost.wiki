@@ -22,4 +22,5 @@ On the Expo dashboard:
 
 # Resolution
 
-[Trigger builds from CI](https://docs.expo.dev/build/building-on-ci/)
+* [Trigger builds from CI](https://docs.expo.dev/build/building-on-ci/)
+* [App credentials](https://docs.expo.dev/app-signing/app-credentials/)
