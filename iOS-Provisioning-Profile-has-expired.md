@@ -16,6 +16,10 @@ npx -y eas-cli@latest-eas-build build:internal --platform ios --profile preview 
 
 <img width="1129" height="778" alt="image" src="https://github.com/user-attachments/assets/f839cac6-d9e3-40b3-924e-e4ba46e94e0b" />
 
+On the Expo dashboard:
+
+<img width="1165" height="663" alt="image" src="https://github.com/user-attachments/assets/1a545bd6-948e-4a40-b3ed-a71c16e476a4" />
+
 # Resolution
 
 [Trigger builds from CI](https://docs.expo.dev/build/building-on-ci/)
