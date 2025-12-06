@@ -24,3 +24,9 @@ On the Expo dashboard:
 
 * [Trigger builds from CI](https://docs.expo.dev/build/building-on-ci/)
 * [App credentials](https://docs.expo.dev/app-signing/app-credentials/)
+
+Run:
+
+```
+eas build --platform ios
+```
