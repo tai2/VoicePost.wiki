@@ -1,0 +1,19 @@
+# Symptom
+
+https://expo.dev/accounts/tai2/projects/voice-post/workflows/019af184-d122-7981-a805-422e6c636242
+
+```
+Resolved "preview" environment for the build. Learn more: https://docs.expo.dev/eas/environment-variables/#setting-the-environment-for-your-builds
+Environment variables with visibility "Plain text" and "Sensitive" loaded from the "preview" environment on EAS: EXPO_PUBLIC_DROPBOX_CLIENT_ID, EXPO_PUBLIC_SENTRY_DSN, MAESTRO_SKIP_DROPBOX.
+✔ Using remote iOS credentials (Expo server)
+Distribution Certificate is not validated for non-interactive builds.
+Provisioning Profile has expired.
+Failed to set up credentials.
+Provisioning profile is not configured correctly. Run this command again in interactive mode.
+Error: build:internal command failed.
+npx -y eas-cli@latest-eas-build build:internal --platform ios --profile preview exited with non-zero code: 1
+```
+
+<img width="1129" height="778" alt="image" src="https://github.com/user-attachments/assets/f839cac6-d9e3-40b3-924e-e4ba46e94e0b" />
+
+# Resolution
