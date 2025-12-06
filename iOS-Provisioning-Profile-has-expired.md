@@ -29,4 +29,5 @@ Run:
 
 ```
 eas build --platform ios # refreshes the "App Store" credentials
+eas build --platform ios --profile preview # refreshes the "Ad-hoc" credentials
 ```
