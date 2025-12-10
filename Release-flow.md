@@ -3,7 +3,9 @@
 3. Merge the PR
 4. Android
     1. Go to the [Publishing overview](https://play.google.com/console/developers/8461149685959160470/app/4972172234526454723/publishing) and publish the change
-    2. Go to the [Production](https://play.google.com/console/developers/8461149685959160470/app/4972172234526454723/tracks/4697613000933265062?tab=releases) page, click the "Manage release", then edit the release note
+    2. Go to the [Production](https://play.google.com/console/developers/8461149685959160470/app/4972172234526454723/tracks/4697613000933265062?tab=releases) page
+    3, Click the "Manage release"
+    4. Edit the release note
 6. iOS
     1. Go to [App Store Connect](https://appstoreconnect.apple.com/apps/6741378045/distribution)
     2. Create a new release
